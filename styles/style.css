@@ -1,0 +1,75 @@
+/* DEVELOPER: Remy Hunt, IS117-003, Fall 2026 */
+:root {
+  --navy: #101d35;
+  --navy-light: #1b2d4c;
+  --orange: #ffb12b;
+  --orange-dark: #e99512;
+  --ink: #202b3c;
+  --muted: #64748b;
+  --paper: #f5f7fb;
+}
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: #fff; }
+.site-nav { background: var(--navy); box-shadow: 0 3px 14px rgba(10,20,40,.16); }
+.navbar-brand { letter-spacing: -.03em; }
+.brand-mark { color: var(--orange); font-size: 1.5rem; vertical-align: -.08em; margin-right: .35rem; }
+.navbar .nav-link { color: rgba(255,255,255,.78); padding: .7rem .85rem !important; }
+.navbar .nav-link:hover, .navbar .nav-link.active { color: var(--orange); }
+.dropdown-menu { border: 0; border-radius: .75rem; padding: .5rem; box-shadow: 0 12px 30px rgba(0,0,0,.15); }
+.dropdown-item { border-radius: .45rem; padding: .55rem .8rem; }
+.home-hero { color: #fff; background: radial-gradient(circle at 85% 15%, #314d78 0, transparent 32%), linear-gradient(125deg, #101d35, #1d3458); overflow: hidden; }
+.eyebrow { color: #d68b0d; font-size: .76rem; font-weight: 800; letter-spacing: .16em; }
+.home-hero .eyebrow { color: var(--orange); }
+.home-hero h1 { letter-spacing: -.055em; line-height: 1.04; }
+.text-accent { color: var(--orange); }
+.hero-copy { color: rgba(255,255,255,.78); max-width: 38rem; }
+.hero-art { max-height: 340px; filter: drop-shadow(0 18px 28px rgba(0,0,0,.2)); }
+.btn-accent { background: var(--orange); color: #17243a; border: 1px solid var(--orange); font-weight: 700; }
+.btn-accent:hover { background: var(--orange-dark); border-color: var(--orange-dark); color: #111d31; }
+.section-title { font-weight: 800; letter-spacing: -.035em; }
+.section-intro { max-width: 38rem; color: var(--muted); }
+.feature-card { border: 1px solid #e8edf4; border-radius: 1rem; overflow: hidden; box-shadow: 0 8px 25px rgba(22,39,66,.06); transition: transform .2s ease, box-shadow .2s ease; }
+.feature-card:hover { transform: translateY(-5px); box-shadow: 0 14px 32px rgba(22,39,66,.11); }
+.feature-card .card-img-top { height: 170px; object-fit: cover; background: #edf2f9; padding: 1rem; }
+.feature-card .card-body { padding: 1.4rem; }
+.card-kicker { color: #b7780d; font-size: .7rem; font-weight: 800; letter-spacing: .14em; margin-bottom: 0; }
+.text-link { color: #193c6a; font-weight: 700; text-decoration: none; }
+.text-link:hover { color: #b7780d; }
+.join-strip { background: #fff4dc; border: 1px solid #ffe3a8; }
+.site-footer { background: var(--navy); color: #fff; }
+.site-footer a { color: #ffd17a; text-decoration: none; }
+.site-footer a:hover { color: #fff; text-decoration: underline; }
+.interior-page { flex: 1 0 auto; }
+.page-heading { max-width: 760px; }
+.page-heading h1 { color: var(--navy); letter-spacing: -.045em; }
+.page-heading .lead { color: var(--muted); }
+.content-illustration { background: #eef3fa; padding: 1.5rem; }
+.info-pill { display: inline-block; background: #fff4dc; color: #62420b; border-radius: .65rem; padding: .85rem 1rem; font-weight: 650; }
+.mini-panel, .side-note { background: var(--paper); border: 1px solid #e7edf5; border-radius: 1rem; padding: 1.5rem; }
+.mini-panel h3 { color: #17365f; }
+.step-list { border-left: 2px solid #f3c66f; margin-left: .8rem; }
+.step-item { display: flex; gap: 1rem; padding: 0 0 1.8rem 1.5rem; position: relative; }
+.step-number { background: var(--navy); color: var(--orange); border-radius: .7rem; min-width: 2.6rem; height: 2.6rem; display: grid; place-items: center; font-weight: 800; margin-left: -2.85rem; }
+.step-item p, .event-card p, .team-card p { color: var(--muted); }
+.side-note { background: #f3f6fb; }
+.side-note li { margin-bottom: .55rem; }
+.event-card { background: #fff; border: 1px solid #e5ebf3; border-radius: 1rem; padding: 1.6rem; box-shadow: 0 8px 22px rgba(22,39,66,.05); }
+.event-icon { font-size: 2rem; margin-bottom: .8rem; }
+.event-tag { display: inline-block; color: #62420b; background: #fff1d2; border-radius: 2rem; padding: .35rem .75rem; font-size: .8rem; font-weight: 700; }
+.team-card { padding: 1.5rem; border-radius: 1rem; color: #fff; }
+.team-card p { color: rgba(255,255,255,.88); }
+.team-instinct { background: linear-gradient(145deg, #9a6a0c, #d89a1b); }
+.team-mystic { background: linear-gradient(145deg, #244d83, #3978b5); }
+.team-valor { background: linear-gradient(145deg, #8e3032, #c44b45); }
+.team-symbol { font-size: 2.4rem; margin-bottom: .6rem; }
+.raid-steps li { margin-bottom: .6rem; padding-left: .3rem; }
+.contact-form { background: #fff; border: 1px solid #e6ebf2; border-radius: 1rem; padding: clamp(1.2rem, 3vw, 2rem); box-shadow: 0 8px 25px rgba(22,39,66,.05); }
+.form-control, .form-select { padding: .75rem .9rem; border-color: #d8e0eb; }
+.form-control:focus, .form-select:focus { border-color: #e5a62d; box-shadow: 0 0 0 .2rem rgba(255,177,43,.18); }
+.contact-bubble { width: 3.5rem; height: 3.5rem; display: grid; place-items: center; border-radius: 1rem; background: #fff0ce; color: #80550b; font-size: 1.7rem; margin-bottom: 1rem; }
+@media (max-width: 767.98px) {
+  .home-hero h1 { font-size: clamp(2.5rem, 12vw, 4rem); }
+  .hero-art { max-height: 250px; }
+  .feature-card .card-img-top { height: 145px; }
+  .page-heading { margin-bottom: 2rem !important; }
+}

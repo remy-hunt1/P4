@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- DEVELOPER: Remy Hunt, IS117-003, Fall 2026 -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NJIT Pokémon GO Club — meet fellow Trainers and play together.">
+  <title>Teams & Raids | NJIT Pokémon GO Club</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+  
+</head>
+<body class="d-flex flex-column min-vh-100">
+<nav class="navbar navbar-expand-lg navbar-dark site-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html"><span class="brand-mark">◎</span> NJIT Pokémon GO Club</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle " href="#" id="clubDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Club</a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="clubDropdown">
+            <li><a class="dropdown-item" href="about.html">About the Club</a></li>
+            <li><a class="dropdown-item" href="getting-started.html">Getting Started</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link " href="events.html">Events</a></li>
+        <li class="nav-item"><a class="nav-link active" href="raids.html">Teams &amp; Raids</a></li>
+        <li class="nav-item"><a class="nav-link " href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="container py-5 interior-page">
+  <div class="page-heading mb-5"><p class="eyebrow">PLAY AS A TEAM</p><h1 class="display-5 fw-bold">Teams &amp; Raids</h1><p class="lead">Pokémon GO is more fun when Trainers work together.</p></div>
+  <div class="row g-4 mb-5">
+    <div class="col-md-4"><div class="team-card team-instinct h-100"><div class="team-symbol">⚡</div><h2 class="h4">Team Instinct</h2><p class="mb-0">Yellow team, led by Spark. A team for Trainers who value instinct and trust in their Pokémon.</p></div></div>
+    <div class="col-md-4"><div class="team-card team-mystic h-100"><div class="team-symbol">❄</div><h2 class="h4">Team Mystic</h2><p class="mb-0">Blue team, led by Blanche. A team focused on knowledge, analysis, and understanding Pokémon.</p></div></div>
+    <div class="col-md-4"><div class="team-card team-valor h-100"><div class="team-symbol">🔥</div><h2 class="h4">Team Valor</h2><p class="mb-0">Red team, led by Candela. A team that values strength, passion, and training.</p></div></div>
+  </div>
+  <div class="row g-5 align-items-center">
+    <div class="col-lg-6"><h2 class="h3">How group raids work</h2><p>Raid Battles let Trainers work together to challenge a powerful Pokémon at a Gym. Coordinating with other players can make it easier to join a group and plan around raid activity.</p><ol class="raid-steps"><li>Check the raid and its remaining time.</li><li>Coordinate with other Trainers before joining.</li><li>Choose Pokémon that are useful for the battle.</li><li>Work together and have fun.</li></ol></div>
+    <div class="col-lg-6"><img src="images/raids.svg" class="img-fluid rounded-4 content-illustration" alt="Illustration of a group raid battle"></div>
+  </div>
+  <div class="join-strip mt-5 p-4 rounded-4"><h2 class="h4">Looking for raid partners?</h2><p class="mb-3">Reach out to connect with other NJIT players and learn about future group activities.</p><a href="contact.html" class="btn btn-dark">Get connected</a></div>
+</main>
+<footer class="site-footer mt-auto">
+  <div class="container py-4">
+    <div class="row gy-3 align-items-center">
+      <div class="col-md-7">
+        <p class="mb-1 fw-semibold">NJIT Pokémon GO Club</p>
+        <p class="small mb-0 text-white-50">Connect with fellow Trainers, explore campus, and play together.</p>
+      </div>
+      <div class="col-md-5 text-md-end small">
+        <a href="contact.html">Contact</a>
+        <span class="mx-2">|</span>
+        <a href="index.html#community">Community Guidelines</a>
+        <p class="mb-0 mt-2 text-white-50">© 2026 Remy Hunt. For educational use.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="styles/site.js"></script>
+</body>
+</html>

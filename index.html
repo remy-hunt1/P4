@@ -1,0 +1,87 @@
+<!doctype html>
+<!-- DEVELOPER: Remy Hunt, IS117-003, Fall 2026 -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NJIT Pokémon GO Club — meet fellow Trainers and play together.">
+  <title>Home | NJIT Pokémon GO Club</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+  
+</head>
+<body class="d-flex flex-column min-vh-100">
+<nav class="navbar navbar-expand-lg navbar-dark site-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html"><span class="brand-mark">◎</span> NJIT Pokémon GO Club</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle " href="#" id="clubDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Club</a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="clubDropdown">
+            <li><a class="dropdown-item" href="about.html">About the Club</a></li>
+            <li><a class="dropdown-item" href="getting-started.html">Getting Started</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link " href="events.html">Events</a></li>
+        <li class="nav-item"><a class="nav-link " href="raids.html">Teams &amp; Raids</a></li>
+        <li class="nav-item"><a class="nav-link " href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<header class="home-hero">
+  <div class="container py-5">
+    <div class="row align-items-center g-4 py-lg-4">
+      <div class="col-lg-7">
+        <p class="eyebrow mb-3">TRAIN TOGETHER AT NJIT</p>
+        <h1 class="display-3 fw-bold">Your next adventure<br><span class="text-accent">starts on campus.</span></h1>
+        <p class="lead mt-3 mb-4 hero-copy">Meet other Pokémon GO players, team up for raids, and make campus a place to explore together.</p>
+        <a class="btn btn-accent btn-lg me-2 mb-2" href="contact.html">Join the community</a>
+        <a class="btn btn-outline-light btn-lg mb-2" href="events.html">Explore events</a>
+      </div>
+      <div class="col-lg-5 text-center">
+        <img class="hero-art img-fluid" src="images/pokemon-go-campus.svg" alt="Illustration of a Poké Ball above a campus-inspired landscape">
+      </div>
+    </div>
+  </div>
+</header>
+<main class="container py-5">
+  <section class="text-center mb-4">
+    <p class="eyebrow">FIND YOUR WAY IN</p>
+    <h2 class="section-title">Play more. Connect more.</h2>
+    <p class="section-intro mx-auto">Whether you are a daily player or just getting started, there is a place for you.</p>
+  </section>
+  <div class="row g-4">
+    <div class="col-md-4"><article class="card feature-card h-100"><img src="images/community.svg" class="card-img-top" alt="Illustration of a group of Trainers together"><div class="card-body"><span class="card-kicker">COMMUNITY</span><h3 class="h4 mt-2">Meet other Trainers</h3><p class="card-text">Find students who enjoy Pokémon GO and build friendships beyond the classroom.</p><a href="about.html" class="text-link">Learn about the club →</a></div></article></div>
+    <div class="col-md-4"><article class="card feature-card h-100"><img src="images/events.svg" class="card-img-top" alt="Illustration of a calendar with a Poké Ball"><div class="card-body"><span class="card-kicker">CAMPUS LIFE</span><h3 class="h4 mt-2">Join a meetup</h3><p class="card-text">Take part in casual walks, Community Day meetups, and other group activities.</p><a href="events.html" class="text-link">See event ideas →</a></div></article></div>
+    <div class="col-md-4"><article class="card feature-card h-100"><img src="images/raids.svg" class="card-img-top" alt="Illustration of a raid arena and team emblem"><div class="card-body"><span class="card-kicker">TEAMWORK</span><h3 class="h4 mt-2">Team up for raids</h3><p class="card-text">Coordinate with other players, share tips, and take on raid challenges together.</p><a href="raids.html" class="text-link">Explore teams &amp; raids →</a></div></article></div>
+  </div>
+  <section id="community" class="join-strip mt-5 p-4 p-lg-5 rounded-4">
+    <div class="row align-items-center g-3"><div class="col-lg-8"><p class="eyebrow mb-2">ALL TRAINERS WELCOME</p><h2 class="h2 mb-2">Interested in playing with us?</h2><p class="mb-0">Send a message and let us know you would like to get involved.</p></div><div class="col-lg-4 text-lg-end"><a href="contact.html" class="btn btn-dark btn-lg">Get in touch</a></div></div>
+  </section>
+</main>
+<footer class="site-footer mt-auto">
+  <div class="container py-4">
+    <div class="row gy-3 align-items-center">
+      <div class="col-md-7">
+        <p class="mb-1 fw-semibold">NJIT Pokémon GO Club</p>
+        <p class="small mb-0 text-white-50">Connect with fellow Trainers, explore campus, and play together.</p>
+      </div>
+      <div class="col-md-5 text-md-end small">
+        <a href="contact.html">Contact</a>
+        <span class="mx-2">|</span>
+        <a href="index.html#community">Community Guidelines</a>
+        <p class="mb-0 mt-2 text-white-50">© 2026 Remy Hunt. For educational use.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="styles/site.js"></script>
+</body>
+</html>
